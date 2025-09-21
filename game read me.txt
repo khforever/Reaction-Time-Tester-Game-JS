@@ -1,0 +1,14 @@
+Add three features to the game
+Reaction Time Tester ⏱️
+
+Click the box as soon as it appears!
+
+
+  player best record
+  total time spent on game each time
+ 
+
+
+
+
+  <div id="bestRecord"> </div>
